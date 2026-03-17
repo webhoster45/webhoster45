@@ -8,11 +8,11 @@ I’m a Computer Science student at Paul University, Awka, obsessed with buildin
 
 ## 🖥 Frontend Development
 
-- Languages & Markup: HTML5, CSS3, Sass/SCSS, Less, Tailwind CSS, Bootstrap  
+- Languages & Markup: HTML5, CSS3, Tailwind CSS, 
 - JavaScript: ES6+, TypeScript, DOM Manipulation, Event Handling  
-- Frameworks & Libraries: React.js, React Hooks, Context API, Redux, Zustand, React Router, Next.js, Styled Components, Framer Motion  
+- Frameworks & Libraries: React.js, React Hooks, Context API,  React Router, Next.js, Styled Components, Framer Motion  
 - UI/UX: Responsive Design, Mobile-First Design, CSS Grid & Flexbox, Animations, Component Libraries, Accessibility  
-- Tools: Figma, Photoshop, Illustrator, Canva, VS Code, Chrome DevTools  
+- Tools: Photoshop, Stitch, Canva, VS Code, chrome dev tools  
 
 ---
 
@@ -28,10 +28,10 @@ I’m a Computer Science student at Paul University, Awka, obsessed with buildin
 
 ## ⛓ Blockchain & Web3
 
-- Smart Contracts: Solidity, Hardhat, Truffle, Remix IDE  
-- Platforms: Ethereum Mainnet & Testnets, Binance Smart Chain Testnet  
+- Smart Contracts: Solidity, , Remix IDE  
+- Platforms: Starknet Testnets, shannon Testnet  
 - Libraries & Integration: Web3.js, Ethers.js, Metamask Integration  
-- Concepts: DeFi, NFT Development, Tokenomics, React + Web3 Integration, Blockchain Security, Reactivity & Event-Driven Contracts  
+- Concepts: DeFi, React + Web3 Integration, Blockchain Security, Reactivity & Event-Driven Contracts  
 - Advanced: Reentrancy Protection, Gas Optimization, Vault Logic, Custom Transaction Flows  
 
 ---
